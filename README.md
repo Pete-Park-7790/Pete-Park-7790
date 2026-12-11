@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Harshit Singhal 👋
 
-<!--
-**Pete-Park-7790/Pete-Park-7790** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python tools for network monitoring and security.
 
-Here are some ideas to get you started:
+Final-year B.Tech Computer Science · Ajay Kumar Garg Engineering College · Ghaziabad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn Email
+
+About me
+Interested in networking, cloud and network security
+Currently preparing for Microsoft Azure Network Engineer Associate (AZ-700)
+Looking for Software Development, Cloud and Network Engineering roles
+Projects
+Network Health Monitor
+
+Checks DNS resolution, open TCP ports and ping across multiple hosts in parallel, logs every result to SQLite and shows status, uptime and latency on a Flask dashboard.
+
+Python Flask SQLite
+
+Network Anomaly Detector
+
+An intrusion detection system that uses an Isolation Forest model to flag unusual network connections without static signatures.
+
+Python scikit-learn pandas
+
+Skills
+Languages: C, C++, Python, SQL
+Tools: Flask, scikit-learn, pandas, NumPy, Linux
+Networking and cloud: TCP/IP, DNS, ICMP, Azure networking, intrusion detection
+Certifications
+CS50's Introduction to Computer Science and Introduction to Cybersecurity (Harvard)
+Networking Basics (Cisco Networking Academy)
+Introduction to Cyber Security (Infosys Springboard)
